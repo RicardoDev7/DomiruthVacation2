@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdomiruth_app=self.webpackChunkdomiruth_app||[]).push([["apps_domiruth-app_src_app_features_home_home_routes_ts"],{4869:(s,t,o)=>{o.r(t),o.d(t,{homeRoutes:()=>p});const p=[{path:"",loadComponent:()=>o.e("apps_domiruth-app_src_app_views_portal-vacation_portal-vacation_component_ts").then(o.bind(o,8830)).then(a=>a.PortalVacationComponent)}]}}]);
